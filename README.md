@@ -1,4 +1,4 @@
-# 🎵 IAMusic – Générateur intelligent de playlists Spotify
+# 🎵 IAMusic –
 
 IAMusic est une application web connectée à l’API Spotify qui recommande et joue automatiquement des playlists en fonction **de l’humeur, de l’activité ou des goûts musicaux** de l’utilisateur.  
 Grâce à une **IA locale** (Ollama) et à un **système de mots-clés intelligents**, IAMusic comprend les phrases naturelles (ex. *"je veux me détendre après le travail"*) et sélectionne la playlist la plus adaptée.
